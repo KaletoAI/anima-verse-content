@@ -17,7 +17,7 @@
       ],
       "description": "A clean business suit outfit piece — bundled image + DB row.",
       "checksum_sha256": "ed49f9075afa50b489b82f3599a073f4b1180ff6360f1ae5f49923492ef55806",
-      "download_url": "<<BASE>>/packs/business-suit/pack.zip"
+      "download_url": "https://raw.githubusercontent.com/KaletoAI/anima-verse-content/main/packs/business-suit/pack.zip"
     },
     {
       "id": "item-beige-chinos",
@@ -32,7 +32,7 @@
       ],
       "description": "Beige chinos outfit piece — bundled image + DB row.",
       "checksum_sha256": "eda9b1dddfc32d1825a338438aa25ed6be9c32d3ab5c0af95e758d77a2db4bfe",
-      "download_url": "<<BASE>>/packs/beige-chinos/pack.zip"
+      "download_url": "https://raw.githubusercontent.com/KaletoAI/anima-verse-content/main/packs/beige-chinos/pack.zip"
     }
   ]
 }
