@@ -1,0 +1,13 @@
+{
+  "id": "item-beige-chinos",
+  "type": "item",
+  "name": "Beige Chinos",
+  "slug": "beige-chinos",
+  "tags": [
+    "casual",
+    "outfit"
+  ],
+  "description": "Beige chinos outfit piece — bundled image + DB row.",
+  "checksum_sha256": "eda9b1dddfc32d1825a338438aa25ed6be9c32d3ab5c0af95e758d77a2db4bfe",
+  "size_bytes": 26115
+}

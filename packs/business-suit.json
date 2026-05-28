@@ -1,0 +1,13 @@
+{
+  "id": "item-business-suit",
+  "type": "item",
+  "name": "Business Suit",
+  "slug": "business-suit",
+  "tags": [
+    "business",
+    "outfit"
+  ],
+  "description": "A clean business suit outfit piece — bundled image + DB row.",
+  "checksum_sha256": "ed49f9075afa50b489b82f3599a073f4b1180ff6360f1ae5f49923492ef55806",
+  "size_bytes": 51471
+}
