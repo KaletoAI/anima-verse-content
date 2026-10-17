@@ -5,3 +5,8 @@ node_modules/
 # superpowers plans/specs/scratch — local only
 docs/superpowers/
 .superpowers/
+
+# runtime/build artifacts
+__pycache__/
+*.py[cod]
+*.pid
