@@ -1,3 +1,7 @@
 *.tmp
 .DS_Store
 node_modules/
+
+# superpowers plans/specs/scratch — local only
+docs/superpowers/
+.superpowers/
